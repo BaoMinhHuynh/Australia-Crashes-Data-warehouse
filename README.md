@@ -6,6 +6,8 @@ This project involves building an end-to-end **Mini Data Warehouse** to analyze 
 
 **The goal** of this project is to **transform raw**, **disparate** datasets into a clean, **analytics-ready Star Schema**, enabling efficient and accurate reporting in Business Intelligence tools.
 
+![Overview](/assets/dashboard.png)
+
 ## 📊 Dataset
 
 **Source:** [Australian Road Deaths Database (public dataset)](https://www.bitre.gov.au/statistics/safety/fatal_road_crash_database).
@@ -128,8 +130,6 @@ dbt docs serve
 ```
 
 ### 💡 Key Insights (2024 Data)
-
-![Overview](/assets/dashboard.png)
 
 The finalized data models power a **Power BI dashboard**, revealing critical risk factors and trends regarding road fatalities in Australia for the year 2024:
 
